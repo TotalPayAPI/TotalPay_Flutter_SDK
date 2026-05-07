@@ -116,6 +116,44 @@ class _PaymentScreenState extends State<PaymentScreen> {
         } else {
           _showDialog('Payment Failed', 'The payment was cancelled or failed.');
         }
+
+        /// Update new response with parameters
+        //  final result = await Navigator.push<TotalPayCheckoutResult?>(
+        //           context,
+        //           MaterialPageRoute(
+        //             builder: (_) => CheckoutWebView(
+        //               checkoutUrl: fullRedirect,
+        //               cookieHeader: response.cookies,
+        //               successUrl: paymentRequest.successUrl,
+        //               cancelUrl: paymentRequest.cancelUrl,
+        //             ),
+        //           ),
+        //         );
+        //
+        //         print("Returned from WebView: ${result?.toJson()}");
+        //
+        //         if (result == null) {
+        //           _showDialog(
+        //             'Payment Cancelled',
+        //             'The checkout was closed before a result was returned.',
+        //           );
+        //         } else if (result.status == TotalPayCheckoutStatus.success) {
+        //           _showDialog(
+        //             'Payment Success',
+        //             'Your transaction was successful.\n\n'
+        //             'Payment ID: ${result.paymentId ?? '-'}\n'
+        //             'Transaction ID: ${result.transactionId ?? '-'}\n'
+        //             'Order ID: ${result.orderId ?? '-'}',
+        //           );
+        //         } else if (result.status == TotalPayCheckoutStatus.cancel) {
+        //           _showDialog(
+        //             'Payment Cancelled',
+        //             'The payment was cancelled.\n\n'
+        //             'Payment ID: ${result.paymentId ?? '-'}\n'
+        //             'Transaction ID: ${result.transactionId ?? '-'}\n'
+        //             'Order ID: ${result.orderId ?? '-'}',
+        //           );
+        //         }
       } else {
         _showDialog(
           'Payment Error',
